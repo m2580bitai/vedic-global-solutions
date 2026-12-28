@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Builds the static site into docs/ (what GitHub Pages serves). No dependencies."""
+"""Builds the static site into docs/ (published through the gh-pages branch). No dependencies."""
 import json, html, pathlib
 from content import SERVICES, INDUSTRIES, STEPS
 R = pathlib.Path(__file__).parent; OUT = R/"docs"; C = json.loads((R/"site.json").read_text())
